@@ -1,0 +1,167 @@
+/* CABEÇALHO */
+
+.cabecalho__container{
+    display: flex; /* Define o contêiner como um flex container */
+    justify-content: space-between; /* Espaça os itens igualmente com espaço entre eles */
+    align-items: center; /* Alinha os itens verticalmente ao centro */
+    position: fixed; /* Mantém o cabeçalho fixo no topo da página */
+    top: 0; /* Posiciona o cabeçalho no topo */
+}
+
+.cabecalho__pesquisar__item{
+    display:none; /* Oculta o item de pesquisa por padrão */
+}
+   
+            /* MENU */
+.menu__container{
+    position: fixed; /* Mantém o menu fixo na tela */; 
+    bottom: 0%; /* Posiciona o menu na parte inferior da tela */
+    height: 74px; /* Define a altura do menu */;
+    width: 100%; /* Define a largura do menu para ocupar toda a largura da tela */
+}
+
+.menu__lista{
+    display: flex; /* Define o contêiner como um flex container */
+    justify-content: space-around; /* Espaça os itens igualmente com espaço ao redor */
+   
+}
+
+.menu__lista li{
+    align-self: center; /* Alinha os itens verticalmente ao centro */
+}
+
+.menu__itens{
+    display: flex;/* Define o contêiner como um flex container */
+    flex-direction: column; /* Alinha os itens em uma coluna */
+    gap: 5px; /* Adiciona um espaço de 4px entre os itens */
+}
+
+.menu__lista:nth-child(2),
+.menu__lista:nth-child(3),
+.menu__lista:nth-child(4){
+    display:none; /* Oculta os itens 2, 3 e 4 do menu por padrão */     
+}
+
+        /* VIDEO */
+
+.videos__container{
+    display: flex; /* Define o contêiner como um flex container */
+    flex-wrap: wrap; /* Permite que os itens quebrem para a próxima linha se necessário */
+    gap: 10px; /* Adiciona um espaço de 16px entre os itens */
+
+}
+
+
+
+.videos__item{
+
+    height: 303px; /* Define a altura do item de vídeo */
+    width: 280px; /* Define a largura do item de vídeo para ocupar toda a largura*/
+    flex-grow: 1; /* Permite que o item cresça para ocupar o espaço disponível */
+}
+
+        /* RODAPÉ */
+.rodape__container{
+    display: flex; /* Define o contêiner como um flex container */
+    /* flex-direction: column; /* Alinha os itens em uma coluna */
+    /* flex-wrap: wrap; Permite que os itens quebrem para a próxima linha se necessário */ 
+    flex-flow: column wrap; /* Combina direção de coluna e quebra de linha */
+}
+ 
+    /* SUPERIOR SEÇÃO */
+
+.superior__secao__container{
+    display: flex; /* Define o contêiner como um flex container */
+    align-items: center; /* Alinha os itens verticalmente ao centro */
+    white-space: nowrap; /* Impede que o texto quebre em várias linhas */
+    overflow: scroll; /* Oculta qualquer conteúdo que ultrapasse os limites do contêiner */
+    gap: 15px; /* Adiciona um espaço de 15px entre os itens */; 
+}
+
+
+
+
+
+
+@media (min-width: 834px){
+    /* CABEÇALHO */
+.cabecalho__pesquisar__item{
+    display:block; /* Exibe o item de pesquisa em telas maiores */
+}
+    /* RODAPÉ */
+.rodape__container{
+    justify-content: space-between; /*Espaça os itens igualmente com espaço entre eles*/
+}
+
+
+.menu__container{
+    left: 0; /* Posiciona o menu na parte inferior esquerda da tela */
+    height: auto; /* Define a altura do menu para ocupar toda a altura da tela */
+    width: 74px; /* Define a largura do menu */
+    top:80px; /* Posiciona o menu a 80px do topo da tela */
+}   
+
+
+
+.menu__lista{
+    flex-direction: column; /* Alinha os itens em uma coluna */
+    justify-content:flex-start; /* Alinha os itens ao início do contêiner */
+    padding-top: 15px; /* Adiciona um espaço de 15px no topo do contêiner */
+    gap: 33px; /* Adiciona um espaço de 33px entre os itens */  
+}
+}
+
+@media (min-width: 1440px){
+
+    .menu__container{
+        width: 239px; /* Define a largura do menu para 239px em telas maiores */
+        overflow: scroll; /* Adiciona uma barra de rolagem se o conteúdo ultrapassar os limites do contêiner */
+       
+    }
+
+    .menu__lista:nth-child(2),
+    .menu__lista:nth-child(3),
+    .menu__lista:nth-child(4){
+        display:flex; /* Exibe os itens 2, 3 e 4 do menu em telas maiores */
+}
+    .menu__lista{
+        padding: 20px 17px 20px 15px; /* Adiciona um espaço de 42px entre os itens em telas maiores */  
+        height: auto; /* Define a altura do menu para ocupar toda a altura da tela */
+        gap: 15px;;
+    }
+    .menu__itens{
+
+        flex-direction: row; /* Alinha os itens em uma linha */
+        align-items: center; /* Alinha os itens verticalmente ao centro */
+        gap: 15px; /* Adiciona um espaço de 15px entre os itens */
+    }
+
+    .menu__lista:nth-child(3){
+
+        flex-direction: column-reverse; /* Alinha os itens em uma coluna invertida */
+    }
+
+    .premium{
+        order: 1; /* Move o item premium para a segunda posição */;
+    }
+    .filmes{
+        order: 2; /* Move o item filme para a terceira posição */;
+    }
+    .jogos{
+        order: 3; /* Move o item jogos para a quarta posição */;    
+    }
+    .maispagina{
+        order: 4; /* Move o item maispagina para a quinta posição */;
+    }
+
+
+    
+
+}
+
+
+   
+
+
+
+
